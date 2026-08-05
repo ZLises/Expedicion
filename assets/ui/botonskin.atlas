@@ -1,0 +1,9 @@
+botonskin.png
+size:1024,64
+repeat:none
+boton_down
+bounds:184,2,180,60
+boton_hover
+bounds:366,2,180,60
+boton_up
+bounds:2,2,180,60

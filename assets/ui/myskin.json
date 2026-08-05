@@ -1,0 +1,11 @@
+{
+             "com.badlogic.gdx.graphics.g2d.BitmapFont": {
+	            "default_font": {"file": "fuentebit.fnt"}
+	      },
+              "com.badlogic.gdx.scenes.scene2d.ui.Label$LabelStyle":{
+	            "default" : { "font" : "default_font"}
+	      },
+	      "com.badlogic.gdx.scenes.scene2d.ui.TextButton$TextButtonStyle":{
+                    "default":{"up":"boton_up","down" : "boton_down", "over": "boton_hover", "font" : "default_font"}
+	      }
+}

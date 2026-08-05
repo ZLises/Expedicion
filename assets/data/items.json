@@ -1,0 +1,2070 @@
+{
+  "items": [
+{
+ "id": "0",
+ "nombre": "Anillo Comun",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ANILLO",
+ "rareza": "COMUN",
+ "poder": 28,
+ "suerte": 18,
+ "valor": 13
+},
+
+{
+ "id": "1",
+ "nombre": "Anillo Oro",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ANILLO",
+ "rareza": "RARO",
+ "poder": 43,
+ "suerte": 43,
+ "valor": 20
+},
+
+{
+ "id": "2",
+ "nombre": "Anillo Rubi",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ANILLO",
+ "rareza": "RARO",
+ "poder": 51,
+ "suerte": 58,
+ "valor": 27
+},
+
+{
+ "id": "3",
+ "nombre": "Anillo Esmeralda",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ANILLO",
+ "rareza": "EPICO",
+ "poder": 121,
+ "suerte": 73,
+ "valor": 42
+},
+
+{
+ "id": "4",
+ "nombre": "Anillo Zafiro",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ANILLO",
+ "rareza": "COMUN",
+ "poder": 34,
+ "suerte": 16,
+ "valor": 12
+},
+
+{
+ "id": "5",
+ "nombre": "Anillo Hierro",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ANILLO",
+ "rareza": "RARO",
+ "poder": 67,
+ "suerte": 46,
+ "valor": 21
+},
+
+{
+ "id": "6",
+ "nombre": "Anillo Targon",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ANILLO",
+ "rareza": "LEGENDARIO",
+ "poder": 143,
+ "suerte": 185,
+ "valor": 191
+},
+
+{
+ "id": "7",
+ "nombre": "Anillo Burocrata",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ANILLO",
+ "rareza": "COMUN",
+ "poder": 14,
+ "suerte": 12,
+ "valor": 12
+},
+
+{
+ "id": "8",
+ "nombre": "Anillo Diamantes",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ANILLO",
+ "rareza": "EPICO",
+ "poder": 71,
+ "suerte": 122,
+ "valor": 70
+},
+
+{
+ "id": "9",
+ "nombre": "Anillo Criptonita",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ANILLO",
+ "rareza": "COMUN",
+ "poder": 17,
+ "suerte": 23,
+ "valor": 12
+},
+
+{
+ "id": "10",
+ "nombre": "Arco alas",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "LEGENDARIO",
+ "poder": 111,
+ "suerte": 179,
+ "valor": 178
+},
+
+{
+ "id": "11",
+ "nombre": "Arco",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "EPICO",
+ "poder": 58,
+ "suerte": 76,
+ "valor": 48
+},
+
+{
+ "id": "12",
+ "nombre": "Arco Tirador",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "COMUN",
+ "poder": 11,
+ "suerte": 18,
+ "valor": 19
+},
+
+{
+ "id": "13",
+ "nombre": "Arco Alado",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "COMUN",
+ "poder": 27,
+ "suerte": 22,
+ "valor": 14
+},
+
+{
+ "id": "14",
+ "nombre": "Arco Oro",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "LEGENDARIO",
+ "poder": 111,
+ "suerte": 188,
+ "valor": 166
+},
+
+{
+ "id": "15",
+ "nombre": "Arco Tirador Oro",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "RARO",
+ "poder": 62,
+ "suerte": 50,
+ "valor": 30
+},
+
+{
+ "id": "16",
+ "nombre": "Arco Preciso",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "RARO",
+ "poder": 54,
+ "suerte": 66,
+ "valor": 23
+},
+
+{
+ "id": "17",
+ "nombre": "Arco Duro",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "COMUN",
+ "poder": 34,
+ "suerte": 31,
+ "valor": 13
+},
+
+{
+ "id": "18",
+ "nombre": "Arco Experto",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "COMUN",
+ "poder": 38,
+ "suerte": 17,
+ "valor": 19
+},
+
+{
+ "id": "19",
+ "nombre": "Arco Selva",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "COMUN",
+ "poder": 21,
+ "suerte": 11,
+ "valor": 12
+},
+
+{
+ "id": "20",
+ "nombre": "Arco Alien",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "EPICO",
+ "poder": 125,
+ "suerte": 109,
+ "valor": 56
+},
+
+{
+ "id": "21",
+ "nombre": "Arco Oceano",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "RARO",
+ "poder": 65,
+ "suerte": 64,
+ "valor": 26
+},
+
+{
+ "id": "22",
+ "nombre": "Arco Del Mal",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "COMUN",
+ "poder": 12,
+ "suerte": 23,
+ "valor": 13
+},
+
+{
+ "id": "23",
+ "nombre": "Arco Profesional",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "LEGENDARIO",
+ "poder": 189,
+ "suerte": 182,
+ "valor": 104
+},
+
+{
+ "id": "24",
+ "nombre": "Arco Elfo",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "EPICO",
+ "poder": 96,
+ "suerte": 96,
+ "valor": 37
+},
+
+{
+ "id": "25",
+ "nombre": "Botas Gnomo",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "BOTAS",
+ "rareza": "RARO",
+ "poder": 43,
+ "suerte": 52,
+ "valor": 21
+},
+
+{
+ "id": "26",
+ "nombre": "Botas Gnomo Rojo",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "BOTAS",
+ "rareza": "LEGENDARIO",
+ "poder": 137,
+ "suerte": 184,
+ "valor": 111
+},
+
+{
+ "id": "27",
+ "nombre": "Botas Gnomo Azul",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "BOTAS",
+ "rareza": "LEGENDARIO",
+ "poder": 125,
+ "suerte": 188,
+ "valor": 137
+},
+
+{
+ "id": "28",
+ "nombre": "Botas Elfo",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "BOTAS",
+ "rareza": "COMUN",
+ "poder": 32,
+ "suerte": 32,
+ "valor": 10
+},
+
+{
+ "id": "29",
+ "nombre": "Botas Elfo Rojo",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "BOTAS",
+ "rareza": "RARO",
+ "poder": 52,
+ "suerte": 51,
+ "valor": 39
+},
+
+{
+ "id": "30",
+ "nombre": "Botas Elfo Azul",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "BOTAS",
+ "rareza": "COMUN",
+ "poder": 11,
+ "suerte": 28,
+ "valor": 20
+},
+
+{
+ "id": "31",
+ "nombre": "Botas Ocean",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "BOTAS",
+ "rareza": "EPICO",
+ "poder": 124,
+ "suerte": 120,
+ "valor": 53
+},
+
+{
+ "id": "32",
+ "nombre": "Botas Coral",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "BOTAS",
+ "rareza": "LEGENDARIO",
+ "poder": 151,
+ "suerte": 132,
+ "valor": 168
+},
+
+{
+ "id": "33",
+ "nombre": "Botas Sky",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "BOTAS",
+ "rareza": "EPICO",
+ "poder": 139,
+ "suerte": 123,
+ "valor": 73
+},
+
+{
+ "id": "34",
+ "nombre": "Botitas",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "BOTAS",
+ "rareza": "COMUN",
+ "poder": 26,
+ "suerte": 35,
+ "valor": 20
+},
+
+{
+ "id": "35",
+ "nombre": "Botas Hierro",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "BOTAS",
+ "rareza": "RARO",
+ "poder": 57,
+ "suerte": 61,
+ "valor": 38
+},
+
+{
+ "id": "36",
+ "nombre": "Botas Tela",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "BOTAS",
+ "rareza": "LEGENDARIO",
+ "poder": 158,
+ "suerte": 121,
+ "valor": 160
+},
+
+{
+ "id": "37",
+ "nombre": "Botas Tela y Oro",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "BOTAS",
+ "rareza": "RARO",
+ "poder": 47,
+ "suerte": 68,
+ "valor": 20
+},
+
+{
+ "id": "38",
+ "nombre": "Botas Oro",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "BOTAS",
+ "rareza": "COMUN",
+ "poder": 14,
+ "suerte": 19,
+ "valor": 16
+},
+
+{
+ "id": "39",
+ "nombre": "Botas Gnomo Rey",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "BOTAS",
+ "rareza": "LEGENDARIO",
+ "poder": 110,
+ "suerte": 154,
+ "valor": 172
+},
+
+{
+ "id": "40",
+ "nombre": "Botas Gnomo Buffon",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "BOTAS",
+ "rareza": "COMUN",
+ "poder": 30,
+ "suerte": 17,
+ "valor": 15
+},
+
+{
+ "id": "41",
+ "nombre": "Casco Elfo",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "RARO",
+ "poder": 42,
+ "suerte": 59,
+ "valor": 22
+},
+
+{
+ "id": "42",
+ "nombre": "Casco Gnomo",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "EPICO",
+ "poder": 78,
+ "suerte": 134,
+ "valor": 45
+},
+
+{
+ "id": "43",
+ "nombre": "Casco Gnomo del Mal",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "COMUN",
+ "poder": 35,
+ "suerte": 38,
+ "valor": 17
+},
+
+{
+ "id": "44",
+ "nombre": "Capucha Ladron",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "EPICO",
+ "poder": 95,
+ "suerte": 108,
+ "valor": 54
+},
+
+{
+ "id": "45",
+ "nombre": "Capucha Oro",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "COMUN",
+ "poder": 11,
+ "suerte": 17,
+ "valor": 10
+},
+
+{
+ "id": "46",
+ "nombre": "Capucha Mafioso",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "LEGENDARIO",
+ "poder": 186,
+ "suerte": 173,
+ "valor": 114
+},
+
+{
+ "id": "47",
+ "nombre": "Capucha Sectario",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "LEGENDARIO",
+ "poder": 123,
+ "suerte": 172,
+ "valor": 113
+},
+
+{
+ "id": "48",
+ "nombre": "Capucha Fuego",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "LEGENDARIO",
+ "poder": 180,
+ "suerte": 137,
+ "valor": 139
+},
+
+{
+ "id": "49",
+ "nombre": "Capucha Elfo",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "COMUN",
+ "poder": 23,
+ "suerte": 29,
+ "valor": 14
+},
+
+{
+ "id": "50",
+ "nombre": "Gorro Aprendiz",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "COMUN",
+ "poder": 39,
+ "suerte": 18,
+ "valor": 20
+},
+
+{
+ "id": "51",
+ "nombre": "Gorro Mago",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "RARO",
+ "poder": 58,
+ "suerte": 58,
+ "valor": 36
+},
+
+{
+ "id": "52",
+ "nombre": "Casco Yelmo",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "EPICO",
+ "poder": 75,
+ "suerte": 134,
+ "valor": 48
+},
+
+{
+ "id": "53",
+ "nombre": "Casco Cobre",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "EPICO",
+ "poder": 65,
+ "suerte": 128,
+ "valor": 59
+},
+
+{
+ "id": "54",
+ "nombre": "Casco Oro",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "COMUN",
+ "poder": 18,
+ "suerte": 32,
+ "valor": 12
+},
+
+{
+ "id": "55",
+ "nombre": "Casco Bronce",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "COMUN",
+ "poder": 19,
+ "suerte": 27,
+ "valor": 10
+},
+
+{
+ "id": "56",
+ "nombre": "Casco Esmeralda",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "RARO",
+ "poder": 43,
+ "suerte": 47,
+ "valor": 20
+},
+
+{
+ "id": "57",
+ "nombre": "Casco Oro Caballero",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "EPICO",
+ "poder": 126,
+ "suerte": 114,
+ "valor": 36
+},
+
+{
+ "id": "58",
+ "nombre": "Casco Tierra",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "COMUN",
+ "poder": 26,
+ "suerte": 17,
+ "valor": 12
+},
+
+{
+ "id": "59",
+ "nombre": "Capucha Misterioso",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "COMUN",
+ "poder": 33,
+ "suerte": 36,
+ "valor": 15
+},
+
+{
+ "id": "60",
+ "nombre": "Capucha Adivinador",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "COMUN",
+ "poder": 37,
+ "suerte": 24,
+ "valor": 10
+},
+
+{
+ "id": "61",
+ "nombre": "Capucha Encubierto",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "COMUN",
+ "poder": 14,
+ "suerte": 28,
+ "valor": 15
+},
+
+{
+ "id": "62",
+ "nombre": "Capucha Gnomo",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "LEGENDARIO",
+ "poder": 141,
+ "suerte": 149,
+ "valor": 197
+},
+
+{
+ "id": "63",
+ "nombre": "Casco del Mal",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "RARO",
+ "poder": 44,
+ "suerte": 67,
+ "valor": 39
+},
+
+{
+ "id": "64",
+ "nombre": "Casco de Orco",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "COMUN",
+ "poder": 14,
+ "suerte": 11,
+ "valor": 15
+},
+
+{
+ "id": "65",
+ "nombre": "Casco Orco Rey",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "RARO",
+ "poder": 62,
+ "suerte": 41,
+ "valor": 31
+},
+
+{
+ "id": "66",
+ "nombre": "Casco Fantasma",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "COMUN",
+ "poder": 20,
+ "suerte": 40,
+ "valor": 20
+},
+
+{
+ "id": "67",
+ "nombre": "Casco Pesadilla",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "LEGENDARIO",
+ "poder": 161,
+ "suerte": 135,
+ "valor": 128
+},
+
+{
+ "id": "68",
+ "nombre": "Collar Elfo",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CADENA",
+ "rareza": "COMUN",
+ "poder": 28,
+ "suerte": 22,
+ "valor": 19
+},
+
+{
+ "id": "69",
+ "nombre": "Collar Gnomo",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CADENA",
+ "rareza": "COMUN",
+ "poder": 18,
+ "suerte": 31,
+ "valor": 18
+},
+
+{
+ "id": "70",
+ "nombre": "Collar Ocean",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CADENA",
+ "rareza": "COMUN",
+ "poder": 32,
+ "suerte": 35,
+ "valor": 20
+},
+
+{
+ "id": "71",
+ "nombre": "Collar Creyente",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CADENA",
+ "rareza": "RARO",
+ "poder": 66,
+ "suerte": 49,
+ "valor": 36
+},
+
+{
+ "id": "72",
+ "nombre": "Collar Esmeralda",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CADENA",
+ "rareza": "LEGENDARIO",
+ "poder": 159,
+ "suerte": 188,
+ "valor": 122
+},
+
+{
+ "id": "73",
+ "nombre": "Collar Papa",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CADENA",
+ "rareza": "RARO",
+ "poder": 56,
+ "suerte": 51,
+ "valor": 23
+},
+
+{
+ "id": "74",
+ "nombre": "Collar Coral",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CADENA",
+ "rareza": "COMUN",
+ "poder": 13,
+ "suerte": 15,
+ "valor": 17
+},
+
+{
+ "id": "75",
+ "nombre": "Collar Rico",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CADENA",
+ "rareza": "EPICO",
+ "poder": 98,
+ "suerte": 122,
+ "valor": 55
+},
+
+{
+ "id": "76",
+ "nombre": "Collar Burocrata",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CADENA",
+ "rareza": "COMUN",
+ "poder": 38,
+ "suerte": 15,
+ "valor": 12
+},
+
+{
+ "id": "77",
+ "nombre": "Collar Milenario",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CADENA",
+ "rareza": "EPICO",
+ "poder": 102,
+ "suerte": 116,
+ "valor": 51
+},
+
+{
+ "id": "78",
+ "nombre": "Cortita",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "RARO",
+ "poder": 56,
+ "suerte": 64,
+ "valor": 30
+},
+
+{
+ "id": "79",
+ "nombre": "Espada",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "COMUN",
+ "poder": 27,
+ "suerte": 35,
+ "valor": 16
+},
+
+{
+ "id": "80",
+ "nombre": "Espada Pirata",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "LEGENDARIO",
+ "poder": 122,
+ "suerte": 134,
+ "valor": 124
+},
+
+{
+ "id": "81",
+ "nombre": "Espada Ninja",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "COMUN",
+ "poder": 32,
+ "suerte": 38,
+ "valor": 15
+},
+
+{
+ "id": "82",
+ "nombre": "Espada Gnomo",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "COMUN",
+ "poder": 21,
+ "suerte": 37,
+ "valor": 11
+},
+
+{
+ "id": "83",
+ "nombre": "Machete Asesino",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "COMUN",
+ "poder": 27,
+ "suerte": 14,
+ "valor": 17
+},
+
+{
+ "id": "84",
+ "nombre": "Espada Oro",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "COMUN",
+ "poder": 27,
+ "suerte": 14,
+ "valor": 14
+},
+
+{
+ "id": "85",
+ "nombre": "Espada Profesional",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "COMUN",
+ "poder": 24,
+ "suerte": 29,
+ "valor": 17
+},
+
+{
+ "id": "86",
+ "nombre": "Espada Pirata de Fuego",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "COMUN",
+ "poder": 20,
+ "suerte": 11,
+ "valor": 12
+},
+
+{
+ "id": "87",
+ "nombre": "Espada Asesino",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "RARO",
+ "poder": 52,
+ "suerte": 51,
+ "valor": 25
+},
+
+{
+ "id": "88",
+ "nombre": "Espadita Ninja",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "EPICO",
+ "poder": 79,
+ "suerte": 76,
+ "valor": 68
+},
+
+{
+ "id": "89",
+ "nombre": "Espada Diamante",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "COMUN",
+ "poder": 35,
+ "suerte": 21,
+ "valor": 14
+},
+
+{
+ "id": "90",
+ "nombre": "Espada Ocean",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "EPICO",
+ "poder": 77,
+ "suerte": 108,
+ "valor": 30
+},
+
+{
+ "id": "91",
+ "nombre": "Espada Elfo",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "EPICO",
+ "poder": 78,
+ "suerte": 104,
+ "valor": 71
+},
+
+{
+ "id": "92",
+ "nombre": "Espada Hielo",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "RARO",
+ "poder": 62,
+ "suerte": 70,
+ "valor": 26
+},
+
+{
+ "id": "93",
+ "nombre": "Espada de Volcan",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "COMUN",
+ "poder": 27,
+ "suerte": 39,
+ "valor": 19
+},
+
+{
+ "id": "94",
+ "nombre": "Espada Galaxia",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "EPICO",
+ "poder": 132,
+ "suerte": 125,
+ "valor": 69
+},
+
+{
+ "id": "95",
+ "nombre": "Espada Hoja",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "RARO",
+ "poder": 55,
+ "suerte": 60,
+ "valor": 36
+},
+
+{
+ "id": "96",
+ "nombre": "Espada Villano",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "EPICO",
+ "poder": 60,
+ "suerte": 69,
+ "valor": 72
+},
+
+{
+ "id": "97",
+ "nombre": "Espada Fantasmal",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "EPICO",
+ "poder": 137,
+ "suerte": 87,
+ "valor": 60
+},
+
+{
+ "id": "98",
+ "nombre": "Espada Heroe",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "EPICO",
+ "poder": 106,
+ "suerte": 83,
+ "valor": 57
+},
+
+{
+ "id": "99",
+ "nombre": "Espada Estelar",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "RARO",
+ "poder": 70,
+ "suerte": 51,
+ "valor": 23
+},
+
+{
+ "id": "100",
+ "nombre": "Espada Espejo",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "LEGENDARIO",
+ "poder": 172,
+ "suerte": 188,
+ "valor": 152
+},
+
+{
+ "id": "101",
+ "nombre": "Espada Solar",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "RARO",
+ "poder": 51,
+ "suerte": 58,
+ "valor": 34
+},
+
+{
+ "id": "102",
+ "nombre": "Espada Eclipse",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "RARO",
+ "poder": 55,
+ "suerte": 56,
+ "valor": 20
+},
+
+{
+ "id": "103",
+ "nombre": "Espada Slime",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "COMUN",
+ "poder": 10,
+ "suerte": 24,
+ "valor": 14
+},
+
+{
+ "id": "104",
+ "nombre": "Espada Alien",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "RARO",
+ "poder": 59,
+ "suerte": 45,
+ "valor": 38
+},
+
+{
+ "id": "105",
+ "nombre": "Espada Legendaria",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "LEGENDARIO",
+ "poder": 237,
+ "suerte": 90,
+ "valor": 14
+},
+
+{
+ "id": "106",
+ "nombre": "Espada Galactus",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "COMUN",
+ "poder": 22,
+ "suerte": 21,
+ "valor": 15
+},
+
+{
+ "id": "107",
+ "nombre": "Espada Gelatina",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "COMUN",
+ "poder": 36,
+ "suerte": 26,
+ "valor": 10
+},
+
+{
+ "id": "108",
+ "nombre": "Guantes Soldador",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "GUANTES",
+ "rareza": "EPICO",
+ "poder": 62,
+ "suerte": 78,
+ "valor": 42
+},
+
+{
+ "id": "109",
+ "nombre": "Guantes Oro",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "GUANTES",
+ "rareza": "COMUN",
+ "poder": 40,
+ "suerte": 30,
+ "valor": 11
+},
+
+{
+ "id": "110",
+ "nombre": "Guantes Diamante",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "GUANTES",
+ "rareza": "EPICO",
+ "poder": 64,
+ "suerte": 85,
+ "valor": 61
+},
+
+{
+ "id": "111",
+ "nombre": "Guantes Mallado",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "GUANTES",
+ "rareza": "LEGENDARIO",
+ "poder": 180,
+ "suerte": 169,
+ "valor": 121
+},
+
+{
+ "id": "112",
+ "nombre": "Guantes Caballero",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "GUANTES",
+ "rareza": "COMUN",
+ "poder": 10,
+ "suerte": 14,
+ "valor": 19
+},
+
+{
+ "id": "113",
+ "nombre": "Guantes Ladron",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "GUANTES",
+ "rareza": "EPICO",
+ "poder": 52,
+ "suerte": 132,
+ "valor": 42
+},
+
+{
+ "id": "114",
+ "nombre": "Guantes Magicos",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "GUANTES",
+ "rareza": "LEGENDARIO",
+ "poder": 140,
+ "suerte": 113,
+ "valor": 179
+},
+
+{
+ "id": "115",
+ "nombre": "Hacha",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "LEGENDARIO",
+ "poder": 117,
+ "suerte": 176,
+ "valor": 142
+},
+
+{
+ "id": "116",
+ "nombre": "Hacha Doble Oro",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "COMUN",
+ "poder": 35,
+ "suerte": 19,
+ "valor": 15
+},
+
+{
+ "id": "117",
+ "nombre": "Hacha Gnomo",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "RARO",
+ "poder": 55,
+ "suerte": 70,
+ "valor": 30
+},
+
+{
+ "id": "118",
+ "nombre": "Hacha Diamante",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "COMUN",
+ "poder": 38,
+ "suerte": 32,
+ "valor": 10
+},
+
+{
+ "id": "119",
+ "nombre": "Hacha Doble Diamante",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "RARO",
+ "poder": 50,
+ "suerte": 64,
+ "valor": 37
+},
+
+{
+ "id": "120",
+ "nombre": "Hacha Galactica",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "COMUN",
+ "poder": 36,
+ "suerte": 29,
+ "valor": 17
+},
+
+{
+ "id": "121",
+ "nombre": "Hacha Volcan",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "LEGENDARIO",
+ "poder": 138,
+ "suerte": 179,
+ "valor": 123
+},
+
+{
+ "id": "122",
+ "nombre": "Hacha Guerrero Galactico",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "LEGENDARIO",
+ "poder": 133,
+ "suerte": 124,
+ "valor": 119
+},
+
+{
+ "id": "123",
+ "nombre": "Hacha Heroe",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "COMUN",
+ "poder": 12,
+ "suerte": 32,
+ "valor": 17
+},
+
+{
+ "id": "124",
+ "nombre": "Hacha Doble Malvada",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "RARO",
+ "poder": 49,
+ "suerte": 44,
+ "valor": 23
+},
+
+{
+ "id": "125",
+ "nombre": "Hacha Doble Virtuosa",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "RARO",
+ "poder": 41,
+ "suerte": 52,
+ "valor": 27
+},
+
+{
+ "id": "126",
+ "nombre": "Pechera",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "PECHERA",
+ "rareza": "RARO",
+ "poder": 68,
+ "suerte": 53,
+ "valor": 40
+},
+
+{
+ "id": "127",
+ "nombre": "Pechera Slime",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "PECHERA",
+ "rareza": "COMUN",
+ "poder": 29,
+ "suerte": 17,
+ "valor": 18
+},
+
+{
+ "id": "128",
+ "nombre": "Pechera Mallada",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "PECHERA",
+ "rareza": "COMUN",
+ "poder": 28,
+ "suerte": 16,
+ "valor": 10
+},
+
+{
+ "id": "129",
+ "nombre": "Pechera Oro",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "PECHERA",
+ "rareza": "RARO",
+ "poder": 60,
+ "suerte": 45,
+ "valor": 32
+},
+
+{
+ "id": "130",
+ "nombre": "Pechera Samurai",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "PECHERA",
+ "rareza": "COMUN",
+ "poder": 40,
+ "suerte": 17,
+ "valor": 16
+},
+
+{
+ "id": "131",
+ "nombre": "Pechera Samurai Asesino",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "PECHERA",
+ "rareza": "RARO",
+ "poder": 40,
+ "suerte": 58,
+ "valor": 40
+},
+
+{
+ "id": "132",
+ "nombre": "Pechera Caballero",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "PECHERA",
+ "rareza": "COMUN",
+ "poder": 13,
+ "suerte": 29,
+ "valor": 17
+},
+
+{
+ "id": "133",
+ "nombre": "Pechera General",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "PECHERA",
+ "rareza": "COMUN",
+ "poder": 36,
+ "suerte": 29,
+ "valor": 12
+},
+
+{
+ "id": "134",
+ "nombre": "Pechera Bandido",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "PECHERA",
+ "rareza": "COMUN",
+ "poder": 11,
+ "suerte": 32,
+ "valor": 16
+},
+
+{
+ "id": "135",
+ "nombre": "Pechera Rey Bandido",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "PECHERA",
+ "rareza": "LEGENDARIO",
+ "poder": 152,
+ "suerte": 117,
+ "valor": 198
+},
+
+{
+ "id": "136",
+ "nombre": "Pechera Samurai Novato",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "PECHERA",
+ "rareza": "EPICO",
+ "poder": 78,
+ "suerte": 93,
+ "valor": 66
+},
+
+{
+ "id": "137",
+ "nombre": "Pechera Asesino Samurai",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "PECHERA",
+ "rareza": "RARO",
+ "poder": 54,
+ "suerte": 56,
+ "valor": 38
+},
+
+{
+ "id": "138",
+ "nombre": "Pechera Medieval",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "PECHERA",
+ "rareza": "EPICO",
+ "poder": 116,
+ "suerte": 123,
+ "valor": 53
+},
+
+{
+ "id": "139",
+ "nombre": "Pechera Guerrero Legendario",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "PECHERA",
+ "rareza": "EPICO",
+ "poder": 67,
+ "suerte": 123,
+ "valor": 59
+},
+
+{
+ "id": "140",
+ "nombre": "Pechera Ninja",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "PECHERA",
+ "rareza": "EPICO",
+ "poder": 84,
+ "suerte": 138,
+ "valor": 62
+},
+
+{
+ "id": "141",
+ "nombre": "Pechera Ninja Experto",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "PECHERA",
+ "rareza": "COMUN",
+ "poder": 13,
+ "suerte": 19,
+ "valor": 14
+},
+
+{
+ "id": "142",
+ "nombre": "Pechera Hierro",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "PECHERA",
+ "rareza": "COMUN",
+ "poder": 13,
+ "suerte": 15,
+ "valor": 17
+},
+
+{
+ "id": "143",
+ "nombre": "Pechera Cobre",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "PECHERA",
+ "rareza": "EPICO",
+ "poder": 138,
+ "suerte": 52,
+ "valor": 36
+},
+
+{
+ "id": "144",
+ "nombre": "Pechera Oro",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "PECHERA",
+ "rareza": "RARO",
+ "poder": 69,
+ "suerte": 67,
+ "valor": 33
+},
+
+{
+ "id": "145",
+ "nombre": "Pechera Pasto",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "PECHERA",
+ "rareza": "COMUN",
+ "poder": 30,
+ "suerte": 20,
+ "valor": 16
+},
+
+{
+ "id": "146",
+ "nombre": "Pechera Completa",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "PECHERA",
+ "rareza": "EPICO",
+ "poder": 88,
+ "suerte": 128,
+ "valor": 35
+},
+
+{
+ "id": "147",
+ "nombre": "Casco Jinete",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "RARO",
+ "poder": 43,
+ "suerte": 46,
+ "valor": 33
+},
+
+{
+ "id": "148",
+ "nombre": "Casco Espectral",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "CASCO",
+ "rareza": "EPICO",
+ "poder": 108,
+ "suerte": 139,
+ "valor": 39
+},
+
+{
+ "id": "149",
+ "nombre": "Vaculo Aprendiz",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "COMUN",
+ "poder": 11,
+ "suerte": 39,
+ "valor": 10
+},
+
+{
+ "id": "150",
+ "nombre": "Vaculo Novato",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "COMUN",
+ "poder": 27,
+ "suerte": 40,
+ "valor": 10
+},
+
+{
+ "id": "151",
+ "nombre": "Vaculo Bosque",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "COMUN",
+ "poder": 10,
+ "suerte": 21,
+ "valor": 20
+},
+
+{
+ "id": "152",
+ "nombre": "Vaculo Elfo",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "RARO",
+ "poder": 50,
+ "suerte": 43,
+ "valor": 36
+},
+
+{
+ "id": "153",
+ "nombre": "Vaculo Rey Elfo",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "RARO",
+ "poder": 66,
+ "suerte": 58,
+ "valor": 35
+},
+
+{
+ "id": "154",
+ "nombre": "Vaculo Hielo",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "EPICO",
+ "poder": 105,
+ "suerte": 106,
+ "valor": 59
+},
+
+{
+ "id": "155",
+ "nombre": "Vaculo Ocean",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "COMUN",
+ "poder": 11,
+ "suerte": 17,
+ "valor": 13
+},
+
+{
+ "id": "156",
+ "nombre": "Vaculo Heroe",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "RARO",
+ "poder": 60,
+ "suerte": 59,
+ "valor": 21
+},
+
+{
+ "id": "157",
+ "nombre": "Vaculo Chaman",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "COMUN",
+ "poder": 38,
+ "suerte": 40,
+ "valor": 17
+},
+
+{
+ "id": "158",
+ "nombre": "Vaculo Sangriento",
+ "path": "items.atlas",
+ "stackeable": false,
+ "stackMax": 1,
+ "tipo": "ARMA",
+ "rareza": "LEGENDARIO",
+ "poder": 142,
+ "suerte": 197,
+ "valor": 103
+}
+]
+}
