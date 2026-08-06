@@ -26,7 +26,7 @@ public class MenuScreen implements Screen{
 	public MenuScreen() {
 		uiStage = new Stage(new ScreenViewport());
         Gdx.input.setInputProcessor(uiStage);
-        poder = new Texture("interfaz/poder.png");
+        poder = new Texture("interfaz/logo.png");
         accion_boton_jugar();
         accion_boton_salir();
         organizarTabla();
@@ -36,7 +36,7 @@ public class MenuScreen implements Screen{
 		
 		tabla.setFillParent(true);
 		tabla.setOrigin(0f,0f);
-		tabla.add(new Image(poder)).width(90).height(90).padBottom(15).row();;
+		tabla.add(new Image(poder)).width(250).height(250).padBottom(2).row();;
 		tabla.add(boton_jugar).width(180).height(80).padBottom(15).row();
 		tabla.add(boton_salir).width(180).height(80).padBottom(15);
 		

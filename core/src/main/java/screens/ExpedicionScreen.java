@@ -4,6 +4,7 @@ import java.util.Random;
 
 import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.Screen;
+import com.badlogic.gdx.audio.Sound;
 import com.badlogic.gdx.graphics.GL20;
 import com.badlogic.gdx.graphics.Texture;
 import com.badlogic.gdx.graphics.g2d.SpriteBatch;
@@ -66,13 +67,15 @@ public class ExpedicionScreen implements Screen{
 	
 	private TextureAtlas atlas = Assets.manager_asset.get("iconos.atlas",TextureAtlas.class);
 	
+	private Sound vender;
+	
 	public ExpedicionScreen(InventoryUI inventario_game_screen) {
 		batch = ((Principal) Gdx.app.getApplicationListener()).batch;
 		uiStage = new Stage(new ScreenViewport());
 		fondo = Assets.manager_asset.get("fondo_medieval.png",Texture.class);
 
 		estado = GameState.SCREEN_EXPEDICION;
-		
+		vender = Assets.manager_asset.get("sounds/vender.wav", Sound.class);
 		this.inventario_game_screen = inventario_game_screen;
 
 		agregarBoton();
@@ -81,8 +84,6 @@ public class ExpedicionScreen implements Screen{
 		
 		
 		organizarTabla();
-		
-		//uiStage.setDebugAll(true);
 	}
 
 	private void agregarBotonVender() {
@@ -95,6 +96,7 @@ public class ExpedicionScreen implements Screen{
 	private void venderInventario() {
 		inventario_expedicion.venderItems();
 		inventario_expedicion.removerItems();
+		vender.play(0.2f);
 	}
 	private void organizarTabla() {
 		

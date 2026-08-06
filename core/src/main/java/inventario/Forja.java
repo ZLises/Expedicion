@@ -3,6 +3,7 @@ package inventario;
 import java.util.Random;
 
 import com.badlogic.gdx.Gdx;
+import com.badlogic.gdx.audio.Sound;
 import com.badlogic.gdx.graphics.Color;
 import com.badlogic.gdx.graphics.Texture;
 import com.badlogic.gdx.graphics.g2d.Batch;
@@ -32,8 +33,10 @@ public class Forja extends Group{
     private Random random = new Random();
     private Texture fondo = Assets.manager_asset.get("interfaz/fondo_inventario.png",Texture.class);
     private int valor_mejora_oro = 0;
+    private Sound forja_sonido;
     public Forja() {
     	setTouchable(Touchable.enabled);
+    	forja_sonido = Assets.manager_asset.get("sounds/forja.wav",Sound.class);
     	construir_forja();
     }
     
@@ -113,6 +116,7 @@ public class Forja extends Group{
     	
     	slot1.getSlot().setItem(null);
     	slot2.getSlot().setItem(item1);
+    	forja_sonido.play();
     }
   
 	public void updateForja() {

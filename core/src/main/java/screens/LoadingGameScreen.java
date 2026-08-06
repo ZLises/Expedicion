@@ -2,6 +2,7 @@ package screens;
 
 import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.Screen;
+import com.badlogic.gdx.audio.Sound;
 import com.badlogic.gdx.graphics.Texture;
 import com.badlogic.gdx.graphics.g2d.TextureAtlas;
 import com.badlogic.gdx.scenes.scene2d.Stage;
@@ -51,6 +52,8 @@ public class LoadingGameScreen implements Screen{
 		Assets.manager_asset.load("interfaz/fondoTaberna.png", com.badlogic.gdx.graphics.Texture.class);
 		Assets.manager_asset.load("interfaz/fondo_inventario.png", com.badlogic.gdx.graphics.Texture.class);
 		Assets.manager_asset.load("interfaz/cartel.png", com.badlogic.gdx.graphics.Texture.class);
+		Assets.manager_asset.load("sounds/forja.wav", Sound.class);
+		Assets.manager_asset.load("sounds/vender.wav", Sound.class);
 	}
 
 	@Override

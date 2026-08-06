@@ -44,6 +44,7 @@ public class GameScreen implements Screen{
 	private Label etiqueta_oro = new Label("", miskin);
 
 	private TextButton boton_expedicion = new TextButton("EXPEDICION",miskin);
+	private TextButton boton_salir = new TextButton("Salir",miskin);
 	
 	private ExpedicionScreen expedicion_screen = new ExpedicionScreen(inventario);
 	
@@ -60,6 +61,7 @@ public class GameScreen implements Screen{
 
 		agregarInventarios(600,100);
 		agregarBoton();
+		agregarBotonSalir();
 		organizarTabla();
 		
 		Aventurero.getAventurero().setOro(1200);
@@ -73,7 +75,8 @@ public class GameScreen implements Screen{
 		tabla.setOrigin(0f,0f);
 		
 		tabla_oro.add(new Image(atlas.findRegion("oro"))).size(32).padRight(5);
-		tabla_oro.add(etiqueta_oro);
+		tabla_oro.add(etiqueta_oro).padRight(35);
+		tabla_oro.add(boton_salir).width(80).height(25);
 		
 		tabla.add(tabla_oro).padLeft(30).left().padTop(5).height(40);
 		tabla.row();
@@ -104,6 +107,13 @@ public class GameScreen implements Screen{
     			irExpedicionScreen();
     		}
     	});
+	}
+	private void agregarBotonSalir() {
+		boton_salir.addListener(new ClickListener() {
+			public void clicked(InputEvent e, float x, float y) {
+				Gdx.app.exit();
+			}
+		});
 	}
 	private void irExpedicionScreen() {
 		inventario.copiarInventario(expedicion_screen.getInventarioUI());
