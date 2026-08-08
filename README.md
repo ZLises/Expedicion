@@ -1,7 +1,7 @@
-# Expedición
+# Expedicion
 
 Juego desarrollado en Java utilizando LibGDX.
-
+screenshots/logo.png
 ## Descripción
 
 Expedición es un videojuego en desarrollo donde el jugador deberá gestionar el inventario de un aventurero, todo el juego se basa en mejorar las probabilidades de obtener mayor cantidad de equipamiento y mejor calidad de equipamiento, mediante las decisiones del jugador.
@@ -40,9 +40,10 @@ Expedicion/
 🚧 Actualmente en desarrollo.
 
 ## Capturas
-
-//proximamente
-
+##Principal
+screenshots/screen1.png
+##Expediciones
+screenshots/screen2.png
 ## Autor
 
 **Ulises Lautaro Lazarte**
