@@ -50,6 +50,8 @@ public class LoadingGameScreen implements Screen{
 		Assets.manager_asset.load("interfaz/forja.png", com.badlogic.gdx.graphics.Texture.class);
 		Assets.manager_asset.load("fondo_medieval.png", com.badlogic.gdx.graphics.Texture.class);
 		Assets.manager_asset.load("interfaz/fondoTaberna.png", com.badlogic.gdx.graphics.Texture.class);
+		Assets.manager_asset.load("interfaz/fondo_taberna.png", com.badlogic.gdx.graphics.Texture.class);
+		Assets.manager_asset.load("interfaz/fondo_dungeon.png", com.badlogic.gdx.graphics.Texture.class);
 		Assets.manager_asset.load("interfaz/fondo_inventario.png", com.badlogic.gdx.graphics.Texture.class);
 		Assets.manager_asset.load("interfaz/cartel.png", com.badlogic.gdx.graphics.Texture.class);
 		Assets.manager_asset.load("sounds/forja.wav", Sound.class);

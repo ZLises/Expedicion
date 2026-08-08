@@ -12,6 +12,8 @@ import com.badlogic.gdx.scenes.scene2d.ui.Skin;
 import com.badlogic.gdx.scenes.scene2d.ui.Table;
 import com.badlogic.gdx.scenes.scene2d.ui.TextButton;
 import com.badlogic.gdx.scenes.scene2d.utils.ClickListener;
+import com.badlogic.gdx.scenes.scene2d.utils.Drawable;
+import com.badlogic.gdx.scenes.scene2d.utils.TextureRegionDrawable;
 import com.badlogic.gdx.utils.viewport.ScreenViewport;
 
 public class MenuScreen implements Screen{
@@ -21,25 +23,34 @@ public class MenuScreen implements Screen{
 	private TextButton boton_jugar = new TextButton("JUGAR",skin);
 	private TextButton boton_salir = new TextButton("SALIR",skin);
 	private Table tabla = new Table();
-	private Texture poder;
+	private Texture logo;
+	private Texture texture;
+	private Drawable background;
 	
 	public MenuScreen() {
+		
 		uiStage = new Stage(new ScreenViewport());
         Gdx.input.setInputProcessor(uiStage);
-        poder = new Texture("interfaz/logo.png");
+        
+        logo = new Texture("interfaz/logo.png");
+        texture = new Texture("interfaz/fondoMenu.png");
+    	background = new TextureRegionDrawable(texture);
+    	
         accion_boton_jugar();
         accion_boton_salir();
         organizarTabla();
-        
 	}
 	private void organizarTabla() {
 		
 		tabla.setFillParent(true);
 		tabla.setOrigin(0f,0f);
-		tabla.add(new Image(poder)).width(250).height(250).padBottom(2).row();;
-		tabla.add(boton_jugar).width(180).height(80).padBottom(15).row();
-		tabla.add(boton_salir).width(180).height(80).padBottom(15);
+		tabla.setSize(1048,500);
+		tabla.setBackground(background);
+		tabla.add(new Image(logo)).width(450).height(250).row();;
+		tabla.add(boton_jugar).width(120).height(60).padBottom(15).row();
+		tabla.add(boton_salir).width(120).height(60);
 		
+		tabla.setDebug(false);
 		uiStage.addActor(tabla);
 		
 	}

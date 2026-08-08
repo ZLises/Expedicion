@@ -56,7 +56,7 @@ public class GameScreen implements Screen{
 	public GameScreen() {
 		batch = ((Principal) Gdx.app.getApplicationListener()).batch;
 		uiStage = new Stage(new ScreenViewport());
-		fondo = Assets.manager_asset.get("interfaz/fondoTaberna.png",Texture.class);
+		fondo = Assets.manager_asset.get("interfaz/fondo_taberna.png",Texture.class);
 		avatar = Assets.manager_asset.get("avatar/avatar1.png",Texture.class);
 
 		agregarInventarios(600,100);
@@ -64,7 +64,7 @@ public class GameScreen implements Screen{
 		agregarBotonSalir();
 		organizarTabla();
 		
-		Aventurero.getAventurero().setOro(1200);
+		Aventurero.getAventurero().setOro(1000);
 	}
 
 	private void organizarTabla() {
@@ -122,8 +122,8 @@ public class GameScreen implements Screen{
 	
 	private void agregarInventarios(float posX, float posY) {
 
-		for(int i=0;i<10;i++) {
-			ItemInstance item = ItemDataBase.getInstance().rollLoot(100,"viaje4");
+		for(int i=0;i<5;i++) {
+			ItemInstance item = ItemDataBase.getInstance().rollLoot(100,"viaje1");
 			inventario.agregarItemEnPosicion(item, i);
 		}
 

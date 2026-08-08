@@ -51,10 +51,10 @@ public class ExpedicionScreen implements Screen{
 
 	private GameState estado;
 	
-	private Viaje viaje1 = new Viaje("Bosque","viaje1", 1234,2f, Assets.manager_asset.get("avatar/bosque.png", Texture.class));
-	private Viaje viaje2 = new Viaje("Cementerio","viaje2", 50, 2f,Assets.manager_asset.get("avatar/cementerio.png", Texture.class));
-	private Viaje viaje3 = new Viaje("Pantano","viaje3", 50,2f,Assets.manager_asset.get("avatar/pantano.png", Texture.class));
-	private Viaje viaje4 = new Viaje("Infierno","viaje4", 50, 2f,Assets.manager_asset.get("avatar/infierno.png", Texture.class));
+	private Viaje viaje1 = new Viaje("Bosque","viaje1", 50,2f, Assets.manager_asset.get("avatar/bosque.png", Texture.class));
+	private Viaje viaje2 = new Viaje("Cementerio","viaje2", 150, 4f,Assets.manager_asset.get("avatar/cementerio.png", Texture.class));
+	private Viaje viaje3 = new Viaje("Pantano","viaje3", 250,5f,Assets.manager_asset.get("avatar/pantano.png", Texture.class));
+	private Viaje viaje4 = new Viaje("Infierno","viaje4", 450, 10f,Assets.manager_asset.get("avatar/infierno.png", Texture.class));
 	
 	private MiTimer mitimer = new MiTimer();
 	
@@ -72,7 +72,7 @@ public class ExpedicionScreen implements Screen{
 	public ExpedicionScreen(InventoryUI inventario_game_screen) {
 		batch = ((Principal) Gdx.app.getApplicationListener()).batch;
 		uiStage = new Stage(new ScreenViewport());
-		fondo = Assets.manager_asset.get("fondo_medieval.png",Texture.class);
+		fondo = Assets.manager_asset.get("interfaz/fondo_dungeon.png",Texture.class);
 
 		estado = GameState.SCREEN_EXPEDICION;
 		vender = Assets.manager_asset.get("sounds/vender.wav", Sound.class);
@@ -81,7 +81,6 @@ public class ExpedicionScreen implements Screen{
 		agregarBoton();
 		agregarBotonIniciar();
 		agregarBotonVender();
-		
 		
 		organizarTabla();
 	}
