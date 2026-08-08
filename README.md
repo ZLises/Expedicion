@@ -42,7 +42,7 @@ Expedicion/
 🚧 Actualmente en desarrollo.
 
 ## Capturas
-!Principal
+##Principal
 
 screenshots/screen1.png
 
