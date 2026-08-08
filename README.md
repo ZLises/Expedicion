@@ -2,7 +2,7 @@
 
 Juego desarrollado en Java utilizando LibGDX.
 
-screenshots/logo.png
+<img width="1024" height="1024" alt="logo" src="https://github.com/user-attachments/assets/05774848-ad8a-4b4b-9946-dbb04998e08e" />
 
 ## Descripción
 
@@ -44,11 +44,11 @@ Expedicion/
 ## Capturas
 ##Principal
 
-screenshots/screen1.png
+<img width="1043" height="496" alt="screen1" src="https://github.com/user-attachments/assets/c0e87dd4-1b2b-4895-acb1-ee130fe55c49" />
 
 ##Expediciones
 
-screenshots/screen2.png
+<img width="1043" height="494" alt="screen2" src="https://github.com/user-attachments/assets/8a239b93-d021-464c-8849-caf753a2460b" />
 
 ## Autor
 
