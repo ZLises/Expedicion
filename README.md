@@ -2,7 +2,7 @@
 
 Juego desarrollado en Java utilizando LibGDX.
 
-<img width="1024" height="1024" alt="logo" src="https://github.com/user-attachments/assets/05774848-ad8a-4b4b-9946-dbb04998e08e" />
+<img width="300" height="300" alt="logo" src="https://github.com/user-attachments/assets/05774848-ad8a-4b4b-9946-dbb04998e08e" />
 
 ## Descripción
 
